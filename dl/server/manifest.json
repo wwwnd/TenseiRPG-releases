@@ -1,0 +1,25 @@
+{
+ "version": "0.5.30",
+ "date": "2026-11-30",
+ "time": "2026-11-30T02:57:10+00:00",
+ "code": "cc9a482",
+ "protocol": 29,
+ "builds": [
+  {
+   "sha256": "5cf2f8afb0e8aa589a455fb9b4681138e1ed49922d853ccc57f3fe940455b583",
+   "size": 28885765,
+   "parts": [
+    "f/5cf2f8afb0e8aa589a455fb9.0"
+   ],
+   "rid": "linux-arm64"
+  },
+  {
+   "sha256": "b69ece50b670365b4fdef973a297395855a2e489b9184918ac92bcd856705ada",
+   "size": 30118548,
+   "parts": [
+    "f/b69ece50b670365b4fdef973.0"
+   ],
+   "rid": "linux-x64"
+  }
+ ]
+}
